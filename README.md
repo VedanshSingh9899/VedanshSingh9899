@@ -3,11 +3,11 @@ Hi 👋, I'm Vedansh Singh
 </h1>
 
 <h3 align="center">
-Backend Developer • Building Secure & Scalable APIs
+Backend Developer • Building backend applications, APIs and exploring systems engineering
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&center=true&vCenter=true&width=900&lines=Backend+Developer;Node.js+%7C+PostgreSQL+%7C+Redis;Building+Scalable+REST+APIs;Learning+Docker+%26+Cloud;Always+Optimizing+Performance"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&center=true&vCenter=true&width=900&lines=Backend+Developer;Node.js+%7C+Express+%7C+PostgreSQL+%7C+Redis;Building+Backend+Applications+%26+APIs;Exploring+Systems+Engineering"/>
 </p>
 
 ---
@@ -21,11 +21,11 @@ public:
     string role = "Backend Developer";
 
     vector<string> interests = {
-        "Backend Engineering",
-        "System Design",
+        "Backend Development",
+        "APIs",
         "Authentication",
-        "Performance",
-        "Databases"
+        "Databases",
+        "Systems Engineering"
     };
 
     bool coffee = false;
@@ -34,14 +34,13 @@ public:
 };
 ```
 
-- 🚀 Building backend systems with **Node.js**
-- 🗄 Designing relational databases using **PostgreSQL**
-- ⚡ Using **Redis** for caching and OTP workflows **Magic Link*
-- 🔐 Implementing JWT Authentication & RBAC
-- 📦 Learning Docker and Cloud deployment
-- 📚 I enjoy writing documentation that explains **why** code exists, not just how to use it.
-- 🌱 Currently exploring distributed systems and scalable backend architecture.
-- ✉️ **SMTP** services and working
+- 🚀 Building backend applications with **Node.js** and **Express**
+- 🗄 Working with **PostgreSQL**, **MySQL** and **Redis**
+- 🔐 Experience implementing authentication, authorization and background jobs
+- 🐘 Working with **PHP**, with experience using **Docker**
+- 🧩 Regularly using **TypeScript**, **Next.js** and **React** in application development
+- 🛠 Have also worked with **C**, **C++** and **Java**
+- 📚 I care about maintainability, understanding implementation decisions and documenting **why** code exists
 
 
 ---
@@ -49,34 +48,62 @@ public:
 # ⚒️ Tech Stack
 
 <p align="center">
+<b>Backend</b><br/>
+Node.js • Express.js • PHP<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php" alt="Node.js, Express.js, PHP"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,redis,docker,git,github,linux,js,ts,java,cpp,c,python,react,nextjs,html,css,vscode"/>
+<p align="center">
+<b>Databases</b><br/>
+PostgreSQL • MySQL • Redis<br/><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" alt="PostgreSQL, MySQL, Redis"/>
+</p>
 
-</p>  
+<p align="center">
+<b>Languages</b><br/>
+JavaScript • TypeScript • C • C++ • Java<br/><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,c,cpp,java" alt="JavaScript, TypeScript, C, C++, Java"/>
+</p>
+
+<p align="center">
+<b>Frameworks</b><br/>
+Next.js • React<br/><br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react" alt="Next.js, React"/>
+</p>
+
+<p align="center">
+<b>DevOps & Tools</b><br/>
+Docker • Git • GitHub • Linux • VS Code<br/><br/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode" alt="Docker, Git, GitHub, Linux, VS Code"/>
+</p>
 
 ---
 
-# 🚧 Current Project
+# 🚧 Featured Projects
+
+## [PsycBridge](https://github.com/VedanshSingh9899/psycbridge) — Primary Project
+
+A mental health support platform that I independently developed and deployed, with a Next.js and TypeScript web app and a Node.js/Express backend.
+
+- Practitioner registration with OTP and email verification
+- JWT sessions with refresh-token rotation
+- Role-restricted admin review of practitioner applications
+- BullMQ processing for verification document uploads
+- PostgreSQL and Redis
+- Anonymous "Talk Now" chat is still in progress; payments are not implemented
 
 ## Education Management Backend
 
-A production-oriented backend focused on scalability and maintainability.
+A backend built with Node.js and Express, using PostgreSQL and Redis.
 
-### Features
+- JWT authentication and refresh-token workflows
+- Role-Based Access Control (RBAC)
+- OTP verification and email workflows
+- Background processing with BullMQ
 
-- JWT Authentication
-- Refresh Token Rotation
-- Redis OTP Verification
-- PostgreSQL
-- Role Based Access Control
-- Docker Deployment
-- Secure File Upload
-- Email Verification,Magic Link
-- SMTP mail system
-- MVC Architecture
-- REST APIs
-- Detailed Documentation
-- Performance Optimization
+## PHP Modernization
+
+Modernization work on a PHP application, involving PHP, Express and Docker.
 
 ---
 
@@ -87,6 +114,8 @@ A production-oriented backend focused on scalability and maintainability.
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=VedanshSingh9899&show_icons=true&theme=tokyonight"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VedanshSingh9899&layout=compact&theme=tokyonight"/>
+
+</p>
 
 ---
 
@@ -109,11 +138,13 @@ I enjoy designing backend systems that are reliable, scalable, and easy for futu
 
 ---
 
-# 📖 Currently Learning
+# 📖 Currently Exploring
 
-- AWS
-- Distributed Systems
+- AWS and cloud infrastructure
+- Distributed systems
 - CI/CD
+- Systems programming
+- Mobile development
 
 ---
 
